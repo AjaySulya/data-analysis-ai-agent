@@ -1,0 +1,32 @@
+# Core
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# LangChain + LangGraph
+langchain>=0.2.0
+langchain-anthropic>=0.1.15
+langgraph>=0.1.0
+
+# Data
+pandas>=2.2.0
+openpyxl>=3.1.2       # Excel support
+pyarrow>=16.0.0       # Parquet support
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.2
+
+# Config & validation
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+
+# Embeddings (optional, for future RAG features)
+# voyageai>=0.2.3
+
+# Dev / testing
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+httpx>=0.27.0          # for FastAPI test client
+
+langchain_huggingface
